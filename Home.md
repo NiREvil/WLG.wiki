@@ -18,21 +18,30 @@ apt install pip
 pip install telebot
 pip install python
 pip install httpx
-install
-install requests
+pip install requests
 
 
 ##How to use
+You can use this script with 
+
 
 #!/bin/bash
-echo "cloning repo"
-git clone https://github.com/NiREvil/warp-license-generator.git
-cd warp-license-generator
-echo "installing requirments"
-chmod +x requirement.sh
-./requirement.sh
-echo " requirements installed successfully."
-python3 main.py
-echo "Installation  complete"
-echo "Now Starting..."
-python3 cfw.py
+
+package_installed() {
+    dpkg -s "$1" &> /dev/null
+}
+
+if ! package_installed telebot; then
+    pip install telebot --user
+fi
+
+if ! package_installed python; then
+    pkg install python --upgrade --user
+fi
+
+if ! package_installed httpx; then
+    pip install httpx --upgrade --user
+fi
+
+if ! package_installed requests; then
+    pip install requests --user
