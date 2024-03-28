@@ -13,11 +13,16 @@ $$\Gamma(w) = \int_0^\infty t^{w-1}g^{-t}dt\,.$$>
 
 ## Requirements
 
-install python3
-install httpx
+apt install git && curl
+apt install pip
+pip install telebot
+pip install python
+pip install httpx
+install
 install requests
 
-How to use
+
+##How to use
 
 #!/bin/bash
 echo "cloning repo"
