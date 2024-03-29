@@ -11,37 +11,25 @@ The * RE function* satisfying $\Gamma(n) = (n-1)!\quad\forall n\in\mathbb N$ is 
 $$\Gamma(w) = \int_0^\infty t^{w-1}g^{-t}dt\,.$$>
 
 
-## Requirements
+The function $f(x) = \int_0^\infty \frac{x^t}{\Gamma(t+1)} \, dt$ - Mathematics Stack Exchange</title>
 
-apt install git && curl
-apt install pip
-pip install telebot
-pip install python
-pip install httpx
-pip install requests
+##### Requirements
 
+\begin{lstlisting}
+for i = 1:3
+	if i >= 5                    % literate programming replacement
+		disp('cool');           % comment with some §\mcommentfont\LaTeX in it: $\mcommentfont\pi x^2$§
+	end
+	[~,ind] = max(vec);
+	x_last = x(1,end);
+	
+4- 
+National characters If you type in such characters directly as characters of
+codes 128–255 and use them also in listings, let the package know it—or you’ll
+get really funny results. extendedchars=true allows and extendedchars=false
+prohibits listings from handling
 
-##How to use
-You can use this script with 
-
-
-#!/bin/bash
-
-package_installed() {
-    dpkg -s "$1" &> /dev/null
-}
-
-if ! package_installed telebot; then
-    pip install telebot --user
-fi
-
-if ! package_installed python; then
-    pkg install python --upgrade --user
-fi
-
-if ! package_installed httpx; then
-    pip install httpx --upgrade --user
-fi
-
-if ! package_installed requests; then
-    pip install requests --user
+5-
+→ I have problems using inputenc together with listings. This could be a compatibility
+problem. Make a bug report as described in section 6 Troubleshooting.
+The extended characters don’t cover Arabic, Chinese, Hebrew, Japanese, and
